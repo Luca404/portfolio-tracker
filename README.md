@@ -2,7 +2,7 @@
 
 Full-stack web app for tracking and analyzing investment portfolios. Built with FastAPI + React, backed by Supabase.
 
-Part of the **Trackr ecosystem** — shares the same Supabase database with the [Trackr PWA](../trackr).
+Part of the **Trackr ecosystem** — shares the same Supabase database with the [moneyTrackr](https://github.com/Trackrs/moneyTrackr).
 
 ## Features
 
